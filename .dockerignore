@@ -1,0 +1,15 @@
+node_modules
+.output
+.nitro
+.tanstack
+.git
+.agents
+.claude
+.vscode
+.env
+.env.*
+!.env.example
+Dockerfile
+compose.yaml
+*.log
+.DS_Store

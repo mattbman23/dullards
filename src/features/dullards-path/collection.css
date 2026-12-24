@@ -1,0 +1,35 @@
+/* Longer excerpts reflow while the original fables keep their deliberate breaks. */
+.page[data-kind="teaching"] {
+	width: min(42rem, 86%);
+}
+.page[data-kind="teaching"] #verse h1 {
+	font-size: clamp(2rem, 4.4vw, 4.6rem);
+}
+.page[data-kind="teaching"] #verse h1 span {
+	white-space: normal;
+	text-wrap: pretty;
+}
+.page[data-kind="teaching"] .attribution {
+	text-align: left;
+}
+.entry[data-kind="teaching"] .source {
+	text-align: left;
+	margin-right: 2.6rem;
+}
+#reader[data-kind="teaching"] #story p {
+	white-space: pre-line;
+}
+@media (max-width: 760px) {
+	.page[data-kind="teaching"] #verse h1 {
+		font-size: clamp(2rem, 8.7vw, 3.5rem);
+	}
+}
+/* Saved bookmarks whose entry was removed from the published content. */
+.unavailable {
+	margin: 1.25rem 0 0;
+	color: var(--muted);
+}
+.unavailable button {
+	color: var(--red);
+	border-bottom: 1px solid;
+}

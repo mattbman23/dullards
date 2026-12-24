@@ -1,0 +1,62 @@
+{
+  "name": "dullard",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "imports": {
+    "#/*": "./src/*"
+  },
+  "scripts": {
+    "dev": "vite dev --port 3000",
+    "build": "vite build",
+    "start": "node .output/server/index.mjs",
+    "preview": "vite preview",
+    "format": "biome format",
+    "lint": "biome lint",
+    "check": "biome check",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@tanstack/react-devtools": "0.10.17",
+    "@tanstack/react-router": "1.172.1",
+    "@tanstack/react-router-devtools": "1.167.7",
+    "@tanstack/react-start": "1.170.3",
+    "@tanstack/router-core": "1.173.1",
+    "nitro": "3.0.261211-rc",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.4.5",
+    "@tanstack/devtools-vite": "0.8.8",
+    "@tanstack/intent": "0.5.7",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^6.0.1",
+    "typescript": "^6.0.2",
+    "vite": "^8.0.0"
+  },
+  "intent": {
+    "skills": [
+      "@biomejs/biome",
+      "@tanstack/devtools-vite",
+      "@tanstack/react-devtools",
+      "@tanstack/react-router",
+      "@tanstack/react-router-devtools",
+      "@tanstack/react-start",
+      "@tanstack/router-core",
+      "@types/node",
+      "@types/react",
+      "@types/react-dom",
+      "@vitejs/plugin-react",
+      "nitro",
+      "react",
+      "react-dom",
+      "typescript",
+      "vite"
+    ]
+  }
+}

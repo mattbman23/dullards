@@ -1,0 +1,25 @@
+{
+  "bundler": "vite",
+  "projectName": "dullard",
+  "mode": "file-router",
+  "typescript": true,
+  "packageManager": "npm",
+  "includeExamples": false,
+  "tailwind": false,
+  "projectPreset": "default",
+  "routerOnly": false,
+  "addOnOptions": {
+    "biome": {
+      "preset": "recommended"
+    }
+  },
+  "git": true,
+  "install": true,
+  "intent": true,
+  "version": 1,
+  "framework": "react",
+  "chosenAddOns": [
+    "biome",
+    "nitro"
+  ]
+}

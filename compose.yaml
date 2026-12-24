@@ -1,0 +1,17 @@
+services:
+  app:
+    build: .
+    image: dullards-path
+    restart: unless-stopped
+    env_file:
+      - path: .env
+        required: false
+    # Bound to localhost: put an HTTPS reverse proxy (Caddy, nginx, Traefik) in
+    # front, and point the GitHub webhook at https://<your-domain>/api/github-webhook.
+    ports:
+      - "127.0.0.1:3000:3000"
+    volumes:
+      - content:/data
+
+volumes:
+  content:

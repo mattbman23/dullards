@@ -1,0 +1,891 @@
+[
+	{
+		"id": "the-keeper-of-the-steps",
+		"kind": "fable",
+		"title": "The Keeper of the Steps",
+		"theme": "Perseverance",
+		"scene": "autumn",
+		"lines": "The mountain does|not ask <em>how fast</em>|you climb.",
+		"story": [
+			"Every autumn the temple held a race up its nine hundred steps. Every autumn a boy named Shan finished last.",
+			"In his fifteenth year he stopped at the bend where the old keeper sat eating a pear. Far above them, the winners were already ringing the bell.",
+			"“I think I’ll go home,” Shan said.",
+			"The keeper cut the pear in two. “The mountain does not ask how fast you climb.”",
+			"While they ate, Shan noticed a loose stone under his heel. He wedged a chip of slate beneath it. On the next landing he found another. By the time he reached the temple, the cooks were putting away the bowls.",
+			"All winter he came back with a basket of slate.",
+			"The following autumn his grandmother climbed to the temple for the first time in eleven years. At the bend she stopped to catch her breath. Shan, who had been walking beside her, took a pear from his sleeve."
+		]
+	},
+	{
+		"id": "the-red-umbrella",
+		"kind": "fable",
+		"title": "The Red Umbrella",
+		"theme": "Courage",
+		"scene": "winter",
+		"lines": "Sometimes courage|is a <em>second knock</em>|at the same door.",
+		"story": [
+			"A dyer and her younger sister had quarreled over a bolt of silk. Seven winters passed. The silk became a wedding robe, then a child’s jacket, then a small red purse. The quarrel stayed exactly the same size.",
+			"One snowy morning the dyer took her red umbrella across the bridge. She knocked once on her sister’s door. No one answered.",
+			"She had almost reached the bridge again when she remembered something their mother used to say. “Sometimes courage is a second knock at the same door.”",
+			"This time she waited. From inside came the slow scrape of a stool, then the rattle of a latch.",
+			"Her sister stood there, leaning hard on a stick. “I’m slower than I was,” she said.",
+			"“So am I,” the dyer said. “It took me seven years to get here.”"
+		]
+	},
+	{
+		"id": "the-ferrymans-lesson",
+		"kind": "fable",
+		"title": "The Ferryman’s Lesson",
+		"theme": "Patience",
+		"scene": "spring",
+		"lines": "Give the water time|to show you <em>where</em>|the stones lie.",
+		"story": [
+			"On his first morning alone with the ferry, Wen ran aground three times. Each time he jumped into the shallows and pushed until the boat came free. Each time the mud rose in a great brown cloud.",
+			"By noon there was a line of merchants on the bank. Wen’s father came down with two bowls of rice and sat on the bow.",
+			"“Give the water time to show you where the stones lie.”",
+			"Wen ate quickly. His father, who had only four teeth, ate very slowly.",
+			"By the bottom of the second bowl, Wen could see a narrow passage between two long shelves of rock. He took the merchants across without wetting his shoes.",
+			"For the rest of that spring, when the river ran low, he carried a stool and a fishing line down to the crossing. The merchants thought he had taken up fishing."
+		]
+	},
+	{
+		"id": "tea-by-the-falls",
+		"kind": "fable",
+		"title": "Tea by the Falls",
+		"theme": "Friendship",
+		"scene": "summer",
+		"lines": "A friend knows|when to let the|<em>river</em> speak.",
+		"story": [
+			"After the examinations, two friends met at their old pavilion by the falls. One had been given a post in the capital. The other had folded his letter into a square so small it fit beneath his thumb.",
+			"On the way up, the new official had prepared a fine speech about the many roads a man could take through life.",
+			"Now he looked at his friend’s thumb. He put the kettle on.",
+			"For a long time the waterfall filled the pavilion. They drank three pots of tea. At dusk the folded square lay open on the table, held down at the corners by two empty cups.",
+			"Years later a student asked the unsuccessful scholar how he had chosen his oldest friend.",
+			"“I chose him the day I found out he could keep a fine speech to himself. A friend knows when to let the river speak.”"
+		]
+	},
+	{
+		"id": "the-potters-mark",
+		"kind": "fable",
+		"title": "The Potter’s Mark",
+		"theme": "Perseverance",
+		"scene": "summer",
+		"lines": "A steady hand|is made of many|<em>unsteady</em> mornings.",
+		"story": [
+			"The governor wanted a hundred cups, each marked with a swallow no larger than a grain of rice. He watched the potter paint one in a single breath.",
+			"“A gift like that must run in your family,” he said.",
+			"The potter took him out to the courtyard. Its paving stones were broken tiles laid face up. On every piece a small bird dipped, lurched or tumbled out of the sky.",
+			"“A steady hand is made of many unsteady mornings.”",
+			"The governor bent to pick up a shard. Its swallow had a long beak, one wing and a decidedly surprised expression.",
+			"“May I have this one, too?” he asked. “My daughter has just begun to paint.”"
+		]
+	},
+	{
+		"id": "a-cup-on-the-sill",
+		"kind": "fable",
+		"title": "A Cup on the Sill",
+		"theme": "Loss",
+		"scene": "winter",
+		"lines": "Grief still knows|the little ways|we <em>loved.</em>",
+		"story": [
+			"On the first cold morning after her husband died, Lin poured two cups of tea. She stood in the kitchen, angry at her hands.",
+			"Her granddaughter took the second cup to the sill, where her grandfather had liked to sit and watch the sparrows. “We can leave it here until it cools,” she said.",
+			"All winter they watched the little cloud of steam thin above the cup. Some mornings Lin told a story. On others they counted birds.",
+			"In spring the girl found a single cup on the table. She looked at her grandmother.",
+			"“Grief still knows the little ways we loved.” Lin opened the shutters. There on the sill was her husband’s cup, filled to the brim with millet."
+		]
+	},
+	{
+		"id": "the-unfinished-map",
+		"kind": "fable",
+		"title": "The Unfinished Map",
+		"theme": "Humility",
+		"scene": "autumn",
+		"lines": "Leave a little room|on your map for|<em>another’s eyes.</em>",
+		"story": [
+			"An imperial mapmaker arrived in a mountain village to sell copies of his new chart. A charcoal burner studied the neat black lines and asked where he had put the road to the kiln.",
+			"“There is no road there,” the mapmaker said. “I surveyed that ridge myself.”",
+			"The burner invited him home for supper. They walked up a dry streambed, ducked under a leaning pine and came out at a kiln still warm from the morning’s fire.",
+			"The mapmaker stayed a week. On market day he spread the chart out again, this time beside an inkstone and a brush.",
+			"At the foot of the page, where his titles had once been, he wrote a reminder to his apprentices. “Leave a little room on your map for another’s eyes.”"
+		]
+	},
+	{
+		"id": "the-empty-loom",
+		"kind": "fable",
+		"title": "The Empty Loom",
+		"theme": "Rebirth",
+		"scene": "spring",
+		"lines": "The loom is empty.|Your hands still|<em>remember.</em>",
+		"story": [
+			"The spring flood took the weaver’s house, her bolts of cloth and the narrow book in which she kept her patterns. Downstream, strips of blue silk hung in the willows.",
+			"Her neighbors built her a loom. She sat before it for three days, trying to recall the first row of her mother’s kingfisher pattern.",
+			"On the fourth day an old pupil came to visit. She listened, then wound a shuttle with the plainest thread she could find.",
+			"“The loom is empty. Your hands still remember.”",
+			"They worked until the lamps were lit. A blue wing appeared, then the white throat of a bird. By morning a row of kingfishers flew across the cloth.",
+			"They faced the other way this time. The weaver decided to let them."
+		]
+	},
+	{
+		"id": "hope-is-the-foundation-of-human-survival",
+		"kind": "teaching",
+		"title": "Hope is the foundation of human survival",
+		"theme": "Hope",
+		"scene": "spring",
+		"lines": "As long as you have hope, your present circumstances do not have to become your final destination.",
+		"story": [
+			"Strength can diminish, intelligence can deteriorate, wealth can disappear, and relationships can end. However, hope allows a person to continue even when their other advantages are gone.",
+			"Hope does not necessarily solve your problems. Instead, it gives you a reason to keep searching for solutions. Once you believe that nothing can improve, you stop looking for opportunities, even when they exists.",
+			"There is also significance in Hope Gu asking for Ren Zu's heart rather than his lifespan. Hope is not necessarily something you purchase through sacrifice; it is something you cultivate internally.",
+			"<em>In real life:</em>\nYou may lose your job, fail an examination, experience rejection or watch years of effort produce nothing. These circumstances are setbacks, they do not necessary determine the rest of your existence.",
+			"As long as you have hope, your present circumstances do not have to become your final destination."
+		]
+	},
+	{
+		"id": "everything-valuable-comes-at-a-price",
+		"kind": "teaching",
+		"title": "Everything valuable comes at a price",
+		"theme": "Sacrifice",
+		"scene": "autumn",
+		"lines": "Do not merely consider what you are gaining. Consider what you are giving away.",
+		"story": [
+			"Life is governed by opportunity costs. Every decision consumes resources that could have been spent elsewhere.",
+			"Building a successful career requires time. Developing expertise requires practice. Maintaining relationships requires emotion investment. Financial independence may require sacrificing immediate gratification.",
+			"The important question is not whether you must sacrifice something, bu whether what you receive is worth what you sacrifice.",
+			"Do not merely consider what you are gaining. Consider what you are giving away."
+		]
+	},
+	{
+		"id": "strength-without-wisdom-is-insufficient",
+		"kind": "teaching",
+		"title": "Strength without wisdom is insufficient",
+		"theme": "Wisdom",
+		"scene": "autumn",
+		"lines": "Working harder is not always the answer.",
+		"story": [
+			"Working harder is not always the answer. Some problems require intelligence, strategy, patience, cooperation or a completely different approach.",
+			"Strength represents you ability to act. Wisdom represents your ability to determine which actions worth taking.",
+			"A person who works 16 hours a day without direction may accomplish less than someone who understands where their efforts have the greatest impact.",
+			"Similarly, intelligence without action produces little tangible progress. The ideal is to combine the ability to understand a problem with the ability to execute its solution."
+		]
+	},
+	{
+		"id": "understand-the-rules-that-govern-your-environment",
+		"kind": "teaching",
+		"title": "Understand the rules that govern your environment",
+		"theme": "Wisdom",
+		"scene": "autumn",
+		"lines": "Before trying to win the game, understand how the game is played.",
+		"story": [
+			"Every environment operates according to certain principles, whether they are explicitly written or not.",
+			"Businesses follow economic incentives. Organizations follow structures of power. Relationships depend on trust and communication. Nature follows physical laws.",
+			"Understanding these systems gives you an advantage over someone who operates purely through effort.",
+			"For example, being an excellent employee does not automatically result in a promotion. Understanding how an organization evaluates performance, distributes responsibilities and rewards contributions is also important.",
+			"This is not necessarily about exploiting loopholes. It is about understanding reality before attempting to change it.",
+			"Before trying to win the game, understand how the game is played."
+		]
+	},
+	{
+		"id": "courage-does-not-mean-the-absence-of-fear",
+		"kind": "teaching",
+		"title": "Courage does not mean the absence of fear",
+		"theme": "Courage",
+		"scene": "winter",
+		"lines": "Fear is a natural response to uncertainty. Courage is the willingness to act despite that response.",
+		"story": [
+			"Fear is a natural response to uncertainty. Courage is the willingness to act despite that response.",
+			"Many people postpone important decisions because they are waiting to feel completely confident. However, confidence often develops after taking action, not before.",
+			"You may fear changing careers, starting a business, confessing your feelings or confronting failure. Waiting until those fears disappear could mean waiting indefinitely.",
+			"Courage should nevertheless be distinguished from recklessness. A courageous person acknowledges danger and acts deliberately rather than pretending danger does not exist."
+		]
+	},
+	{
+		"id": "faith-provides-direction-when-evidence-is-incomplete",
+		"kind": "teaching",
+		"title": "Faith provides direction when evidence is incomplete",
+		"theme": "Faith",
+		"scene": "spring",
+		"lines": "Faith represents conviction during periods when the outcome is uncertain.",
+		"story": [
+			"Faith represents conviction during periods when the outcome is uncertain.",
+			"Hope tells you that a better future is possible. Faith gives you something to believe in while pursuing that future.",
+			"This does not necessarily refer to religious faith. It can be faith in your principles, your capabilities, your relationships or the process of improvement.",
+			"Someone learning a difficult skill may spend months without noticeable progress. Their belief in the learning process helps them continue until the results become visible.",
+			"However, faith should remain open to evidence. Otherwise, it can become denial."
+		]
+	},
+	{
+		"id": "fear-of-suffering-can-be-worse-than-suffering-itself",
+		"kind": "teaching",
+		"title": "Fear of suffering can be worse than suffering itself",
+		"theme": "Courage",
+		"scene": "winter",
+		"lines": "Human beings often suffer twice: once through anticipation and again through the actual experience.",
+		"story": [
+			"Human beings often suffer twice: once through anticipation and again through the actual experience.",
+			"Sometimes the anticipated suffering is substantially worse than what eventually happens.",
+			"Fear of rejection prevents people from forming relationships. Fear of failure prevents them from attempting difficult goals. Fear of uncertainty keeps them in circumstances they already dislike.",
+			"When fear governs your decisions, you may sacrifice years of potential happiness simply to avoid a temporary period of discomfort.",
+			"The objective is not to eliminate fear, but to prevent fear from becoming the primary decision-maker in your life."
+		]
+	},
+	{
+		"id": "perseverance-can-overcome-a-lack-of-talent",
+		"kind": "teaching",
+		"title": "Perseverance can overcome a lack of talent",
+		"theme": "Perseverance",
+		"scene": "summer",
+		"lines": "Your initial limitations do not necessarily define your eventual capabilities.",
+		"story": [
+			"Talent, intelligence, financial resources and physical advantages influence where someone begins. Perseverance influences how far they can travel over time.",
+			"Many people have the ability to succeed but abandon their efforts when progress becomes uncomfortable or slow.",
+			"Perseverance is particularly powerful because it allows smaller efforts to accumulate into substantial results.",
+			"Perseverance does not mean blindly repeating an ineffective strategy. It means remaining committed to a meaningful objective while adapting your methods.",
+			"<em>Your initial limitations do not necessarily define your eventual capabilities.</em>"
+		]
+	},
+	{
+		"id": "no-one-can-escape-mediocrity-on-your-behalf",
+		"kind": "teaching",
+		"title": "No one can escape mediocrity on your behalf",
+		"theme": "Growth",
+		"scene": "spring",
+		"lines": "A mentor can teach you, but cannot learn for you.",
+		"story": [
+			"Ordinary Abyss symbolizes the condition of remaining stagnant because of comfort, habit, fear or resignation.",
+			"Other people can provide advice, resources, encouragement and opportunities. However, they cannot permanently substitute for your own actions.",
+			"A mentor can teach you, but cannot learn for you. An employer can provide opportunities, but cannot guarantee your development. Someone can encourage you to exercise, but cannot develop your body on your behalf.",
+			"Being ordinary is not inherently bad. The problem arises when you want a different life but continually make decisions that preserve the life you already have."
+		]
+	},
+	{
+		"id": "follow-established-paths-before-creating-your-own",
+		"kind": "teaching",
+		"title": "Follow established paths before creating your own",
+		"theme": "Wisdom",
+		"scene": "autumn",
+		"lines": "Learn from the paths of others, but choose your own destination.",
+		"story": [
+			"Human progress is cumulative. We benefit from knowledge, mistakes and discoveries made by previous generations.",
+			"You do not need to reinvent everything yourself.",
+			"Learning from experienced individuals can save you years of unnecessary mistakes. Established methods provide foundations upon which you can eventually innovate.",
+			"However, following others becomes limiting when you never question where their path leads.",
+			"There is a difference between learning from someone and allowing their decisions to dictate your entire life.",
+			"<em>Learn from the paths of others, but choose your own destination.</em>"
+		]
+	},
+	{
+		"id": "becoming-extraordinary-requires-independent-thinking",
+		"kind": "teaching",
+		"title": "Becoming extraordinary requires independent thinking",
+		"theme": "Independence",
+		"scene": "summer",
+		"lines": "Contrarianism for its own sake is another form of conformity.",
+		"story": [
+			"If you want an outcome that differs from the majority, you may need to make decisions that differ from the majority.",
+			"Conventional decisions often produce conventional outcomes. This is not inherently undesirable, but it can conflict with unconventional ambitions.",
+			"Independent thinking requires examining assumptions, accepting uncertainty and occasionally disagreeing with people you respect.",
+			"That does not mean rejecting every traditional practice. Contrarianism for its own sake is another form of conformity.",
+			"The goal is to make decisions based on your own understanding rather than automatically following the expectations of others."
+		]
+	},
+	{
+		"id": "failure-contains-the-materials-for-future-success",
+		"kind": "teaching",
+		"title": "Failure contains the materials for future success",
+		"theme": "Rebirth",
+		"scene": "spring",
+		"lines": "Failure becomes valuable when it provides information that changes future behavior.",
+		"story": [
+			"Failure becomes valuable when it provides information that changes future behavior.",
+			"A failed business can teach you about customer demand. A rejected application can reveal weaknesses in your preparation. A failed relationship can teach you about communication, compatibility and boundaries.",
+			"Failure itself does not automatically make you stronger. Repeating the same mistake without reflection is not growth.",
+			"Success is often not the opposite of failure. It is the eventual product of failures that have been understood and corrected."
+		]
+	},
+	{
+		"id": "the-difficult-road-can-develop-capabilities-that-the-easy-road-cannot",
+		"kind": "teaching",
+		"title": "The difficult road can develop capabilities that the easy road cannot",
+		"theme": "Growth",
+		"scene": "spring",
+		"lines": "Choose challenges that build capabilities relevant to your goals.",
+		"story": [
+			"Comfortable situations generally demand fewer new capabilities from us. Difficult situations force us to adapt.",
+			"Responsibility develops judgment. Challenging work develops expertise. Physical resistance develops muscles. Difficult conversations develop emotional maturity.",
+			"This creates a distinction between two kinds of reward: the reward you obtain at the end of an experience and the person you become through that experience.",
+			"A difficult journey may provide both.",
+			"However, difficulty is not automatically valuable. Unnecessary suffering, exploitation and pointless work should not be mistaken for personal development.",
+			"Choose challenges that build capabilities relevant to your goals."
+		]
+	},
+	{
+		"id": "effort-has-value-even-before-success-arrives",
+		"kind": "teaching",
+		"title": "Effort has value even before success arrives",
+		"theme": "Perseverance",
+		"scene": "summer",
+		"lines": "Even when a project fails, the capabilities developed through completing it can remain useful in future projects.",
+		"story": [
+			"People often evaluate their efforts exclusively through external rewards.",
+			"Did I get the promotion? Did I earn money? Did I win the competition?",
+			"However, effort can also produce internal rewards: knowledge, discipline, resilience, confidence and better judgment.",
+			"Even when a project fails, the capabilities developed through completing it can remain useful in future projects.",
+			"This means that an unsuccessful endeavor is not necessarily a wasted endeavor."
+		]
+	},
+	{
+		"id": "humility-is-necessary-for-continued-growth",
+		"kind": "teaching",
+		"title": "Humility is necessary for continued growth",
+		"theme": "Humility",
+		"scene": "autumn",
+		"lines": "Success is evidence of what you have accomplished, not proof that you are invulnerable.",
+		"story": [
+			"Success can distort a person's perception of their own abilities.",
+			"A person who has survived previous difficulties may begin believing that they are immune to future failure. Past accomplishments become the justification for ignoring advice and taking unnecessary risks.",
+			"This is especially dangerous because confidence and arrogance initially feel similar.",
+			"Confidence says you possess the ability to attempt something difficult. Arrogance says you cannot possibly be wrong.",
+			"Humility does not require diminishing your achievements. It requires acknowledging that your knowledge and capabilities remain incomplete.",
+			"<em>Success is evidence of what you have accomplished, not proof that you are invulnerable.</em>"
+		]
+	},
+	{
+		"id": "freedom-destiny-and-responsibility",
+		"kind": "teaching",
+		"title": "Freedom, destiny and responsibility",
+		"theme": "Freedom",
+		"scene": "summer",
+		"lines": "Nobody chooses the circumstances into which they are born.",
+		"story": [
+			"Nobody chooses the circumstances into which they are born.",
+			"Your family, nationality, economic background, natural abilities and historical environment influence your opportunities.",
+			"These represent the starting conditions of your life.",
+			"But acknowledging those conditions does not require surrendering every decision to them.",
+			"There are aspects of existence you cannot control, aspects you can influence, and aspects that are entirely your responsibility.",
+			"The greatest waste of energy is attempting to control everything while neglecting the things you can actually change."
+		]
+	},
+	{
+		"id": "freedom-is-often-appreciated-only-after-it-is-lost",
+		"kind": "teaching",
+		"title": "Freedom is often appreciated only after it is lost",
+		"theme": "Freedom",
+		"scene": "summer",
+		"lines": "We frequently mistake the things we have always possessed for things we will always possess.",
+		"story": [
+			"Human beings easily become accustomed to their privileges.",
+			"Health seems ordinary until illness arrives. Financial security seems ordinary until income disappears. Free time seems ordinary until responsibilities consume it.",
+			"We frequently mistake the things we have always possessed for things we will always possess.",
+			"This story encourages gratitude, but also vigilance. Recognize what enables your independence and protect it before it disappears.",
+			"Freedom is much easier to appreciate while you still have the ability to exercise it."
+		]
+	},
+	{
+		"id": "freedom-comes-with-responsibility",
+		"kind": "teaching",
+		"title": "Freedom comes with responsibility",
+		"theme": "Freedom",
+		"scene": "summer",
+		"lines": "The greater your independence, the greater your need for self-discipline.",
+		"story": [
+			"Many people want the benefits of freedom without accepting its consequences.",
+			"They want financial independence without financial discipline. They want autonomy without accountability. They want the freedom to make decisions without bearing responsibility for incorrect decisions.",
+			"But genuine freedom means becoming responsible for the outcomes of your choices.",
+			"Consider employment versus entrepreneurship. An entrepreneur may possess greater autonomy, but must also accept uncertainty, financial obligations and responsibility for business decisions.",
+			"Freedom is not necessarily an easier existence. It is an existence in which you have greater ownership over your decisions.",
+			"The greater your independence, the greater your need for self-discipline."
+		]
+	},
+	{
+		"id": "freedom-and-happiness-are-connected",
+		"kind": "teaching",
+		"title": "Freedom and happiness are connected",
+		"theme": "Freedom",
+		"scene": "summer",
+		"lines": "A meaningful form of happiness comes from having the ability to choose how you live.",
+		"story": [
+			"A meaningful form of happiness comes from having the ability to choose how you live.",
+			"Material comfort alone may not satisfy someone who has no control over their direction in life.",
+			"A prestigious career can feel empty if it requires abandoning everything you value. An impressive income can feel restrictive if maintaining it leaves you unable to pursue anything else.",
+			"However, complete independence is neither possible nor necessary for happiness. Voluntarily accepting commitments can itself be an expression of freedom.",
+			"The distinction is between living according to commitments you deliberately choose and living according to obligations you never examine."
+		]
+	},
+	{
+		"id": "the-pursuit-of-an-unconventional-dream-may-make-you-appear-insane",
+		"kind": "teaching",
+		"title": "The pursuit of an unconventional dream may make you appear insane",
+		"theme": "Dreams",
+		"scene": "spring",
+		"lines": "An unconventional ambition still requires reasoning, evidence, preparation and execution.",
+		"story": [
+			"Society evaluates ambitions according to its existing understanding of what is possible.",
+			"A goal that challenges prevailing assumptions may appear unreasonable before it succeeds.",
+			"Innovators, entrepreneurs, scientists and artists frequently pursue ideas that other people initially misunderstand.",
+			"Nevertheless, being misunderstood is not proof that you are correct. An unconventional ambition still requires reasoning, evidence, preparation and execution.",
+			"The lesson is not to ignore everyone. It is to avoid allowing other people's disbelief to automatically determine what you believe is achievable."
+		]
+	},
+	{
+		"id": "there-are-things-more-valuable-than-survival",
+		"kind": "teaching",
+		"title": "There are things more valuable than survival",
+		"theme": "Purpose",
+		"scene": "autumn",
+		"lines": "Protect your dignity and principles while seeking ways to preserve both freedom and life.",
+		"story": [
+			"Human existence cannot be evaluated purely through the number of years someone lives.",
+			"People also value dignity, autonomy, relationships, beliefs and purpose.",
+			"A life devoted exclusively to avoiding discomfort may gradually lose the very things that make it meaningful.",
+			"Protect your dignity and principles while seeking ways to preserve both freedom and life."
+		]
+	},
+	{
+		"id": "love-relationships-and-loneliness",
+		"kind": "teaching",
+		"title": "Love, relationships and loneliness",
+		"theme": "Love",
+		"scene": "spring",
+		"lines": "Loneliness is not always caused by a lack of people. It can result from a lack of meaningful connection.",
+		"story": [
+			"A person can possess wealth, intelligence, power and social recognition while still feeling profoundly alone.",
+			"Loneliness is not always caused by a lack of people. It can result from a lack of meaningful connection.",
+			"Having many acquaintances does not guarantee that anyone understands you. Being surrounded by coworkers does not necessarily create emotional intimacy.",
+			"One cannot always substitute for the other."
+		]
+	},
+	{
+		"id": "children-and-loved-ones-are-not-possessions",
+		"kind": "teaching",
+		"title": "Children and loved ones are not possessions",
+		"theme": "Love",
+		"scene": "spring",
+		"lines": "Loving someone does not give you ownership over their future.",
+		"story": [
+			"Loving someone does not give you ownership over their future.",
+			"Parents may sacrifice years raising children, only to discover that their children possess ambitions completely different from their own.",
+			"Partners may love each other deeply while requiring independent identities.",
+			"Relationships become unhealthy when affection is used to justify controlling another person's decisions.",
+			"True companionship requires recognizing that the person you love is a separate individual rather than an extension of yourself."
+		]
+	},
+	{
+		"id": "love-cannot-be-purchased-through-sacrifice",
+		"kind": "teaching",
+		"title": "Love cannot be purchased through sacrifice",
+		"theme": "Love",
+		"scene": "spring",
+		"lines": "Love must be freely given, not purchased through suffering.",
+		"story": [
+			"Love is not a transaction in which sufficient effort guarantees a particular emotional response.",
+			"You can provide someone with affection, gifts, attention, loyalty and support without them developing romantic feelings toward you.",
+			"This can be painful because people naturally expect investments to produce returns. But human emotions do not operate like contractual obligations.",
+			"Someone does not owe you love simply because you have treated them well.",
+			"At the same time, you do not need to continually sacrifice yourself in the hope of earning affection.",
+			"<em>Love must be freely given, not purchased through suffering.</em>"
+		]
+	},
+	{
+		"id": "love-can-create-suffering-as-easily-as-happiness",
+		"kind": "teaching",
+		"title": "Love can create suffering as easily as happiness",
+		"theme": "Love",
+		"scene": "spring",
+		"lines": "The intensity of an emotion does not establish whether that emotion is healthy.",
+		"story": [
+			"Love makes people emotionally vulnerable.",
+			"The more important someone becomes to you, the greater their ability to influence your happiness and suffering.",
+			"Love can inspire generosity, courage and personal growth. It can also inspire jealousy, obsession, insecurity and poor judgment.",
+			"The intensity of an emotion does not establish whether that emotion is healthy.",
+			"A loving relationship still requires respect, communication, compatibility and boundaries.",
+			"Love is a powerful force, but power requires direction."
+		]
+	},
+	{
+		"id": "genuine-love-is-different-from-possession",
+		"kind": "teaching",
+		"title": "Genuine love is different from possession",
+		"theme": "Love",
+		"scene": "spring",
+		"lines": "Healthy love requires consideration for both yourself and the other person.",
+		"story": [
+			"There is a fundamental difference between wanting someone to be happy and wanting someone to make you happy.",
+			"Possessive love focuses primarily on what the other person provides. Selfless love recognizes their independent needs and well-being.",
+			"However, selflessness should not mean abandoning your own dignity or accepting mistreatment.",
+			"Healthy love requires consideration for both yourself and the other person.",
+			"When two people care about each other's happiness without attempting to control one another, love becomes companionship rather than dependency."
+		]
+	},
+	{
+		"id": "do-not-allow-grief-to-imprison-you-in-the-past",
+		"kind": "teaching",
+		"title": "Do not allow grief to imprison you in the past",
+		"theme": "Loss",
+		"scene": "winter",
+		"lines": "Memories should inform your life rather than become a replacement for it.",
+		"story": [
+			"Human beings often revisit painful experiences, imagining alternative outcomes.",
+			"What if I had made a different decision? What if I had said something different? What if I could go back?",
+			"Reflection can help you understand the past. Obsession can prevent you from participating in the present.",
+			"You cannot always obtain closure from the people or circumstances that caused your suffering.",
+			"Sometimes closure requires accepting that the past cannot be rewritten while choosing to live differently in the future.",
+			"Memories should inform your life rather than become a replacement for it."
+		]
+	},
+	{
+		"id": "the-meaning-of-life-is-something-you-can-create",
+		"kind": "teaching",
+		"title": "The meaning of life is something you can create",
+		"theme": "Purpose",
+		"scene": "autumn",
+		"lines": "You do not necessarily need to discover your entire life's purpose before beginning to live.",
+		"story": [
+			"There may not be one universal purpose that applies to every human being.",
+			"Some people find meaning through religion. Others find it through relationships, knowledge, creativity, service, discovery or personal achievement.",
+			"Waiting for the universe to reveal a perfectly clear purpose may prevent you from developing one through experience.",
+			"Meaning can emerge from deciding that something is worth your time, your attention and your commitment.",
+			"You do not necessarily need to discover your entire life's purpose before beginning to live."
+		]
+	},
+	{
+		"id": "purpose-can-provide-strength-but-it-can-also-consume-you",
+		"kind": "teaching",
+		"title": "Purpose can provide strength, but it can also consume you",
+		"theme": "Purpose",
+		"scene": "autumn",
+		"lines": "It is possible to be deeply committed to something without allowing it to consume your entire existence.",
+		"story": [
+			"Purpose provides direction and motivation. However, an excessively narrow purpose can consume every other dimension of your identity.",
+			"Someone whose entire identity revolves around their profession may feel completely lost after retirement or unemployment.",
+			"Someone whose identity depends entirely on a romantic relationship may struggle to function when that relationship ends.",
+			"Even a noble purpose can become destructive if it prevents you from recognizing your own needs and the consequences of your actions.",
+			"It is possible to be deeply committed to something without allowing it to consume your entire existence."
+		]
+	},
+	{
+		"id": "attitude-is-the-mask-through-which-the-world-sees-you",
+		"kind": "teaching",
+		"title": "Attitude is the mask through which the world sees you",
+		"theme": "Integrity",
+		"scene": "autumn",
+		"lines": "Do not judge someone's entire character solely through their outward presentation.",
+		"story": [
+			"Other people cannot directly observe everything happening inside your mind. They primarily encounter your behavior, expressions and communication.",
+			"Your attitude influences how others perceive your intentions.",
+			"A knowledgeable person who communicates arrogantly may struggle to gain trust. Someone who communicates with confidence and respect may inspire cooperation.",
+			"However, the mask metaphor also warns that external behavior can conceal internal motivations.",
+			"Do not judge someone's entire character solely through their outward presentation.",
+			"Likewise, do not confuse maintaining a particular public image with developing genuine character."
+		]
+	},
+	{
+		"id": "betraying-yourself-is-a-particularly-dangerous-form-of-betrayal",
+		"kind": "teaching",
+		"title": "Betraying yourself is a particularly dangerous form of betrayal",
+		"theme": "Integrity",
+		"scene": "autumn",
+		"lines": "Personal integrity requires recognizing your values and attempting to live consistently with them.",
+		"story": [
+			"People sometimes abandon their own principles to obtain acceptance, security or approval.",
+			"Occasional compromise is a necessary part of social life. But continuously violating your core values can gradually create resentment and a loss of identity.",
+			"If you repeatedly pretend to enjoy something you dislike, accept circumstances you despise or pursue ambitions that belong to someone else, you may eventually become unfamiliar to yourself.",
+			"Personal integrity requires recognizing your values and attempting to live consistently with them.",
+			"That does not mean refusing to change. Changing a belief after learning something new is different from abandoning a belief purely out of fear."
+		]
+	},
+	{
+		"id": "do-not-deceive-yourself",
+		"kind": "teaching",
+		"title": "Do not deceive yourself",
+		"theme": "Integrity",
+		"scene": "autumn",
+		"lines": "You cannot improve a weakness that you refuse to acknowledge.",
+		"story": [
+			"Human beings are remarkably capable of creating explanations that protect them from uncomfortable truths.",
+			"A person may describe procrastination as preparation. Fear as caution. Jealousy as concern. Pride as confidence. Stagnation as stability.",
+			"These explanations may reduce discomfort temporarily, but they also prevent the underlying problem from being addressed.",
+			"Self-awareness requires being willing to examine your behavior even when the conclusions are unpleasant.",
+			"You cannot improve a weakness that you refuse to acknowledge."
+		]
+	},
+	{
+		"id": "you-are-responsible-for-discovering-who-you-are",
+		"kind": "teaching",
+		"title": "You are responsible for discovering who you are",
+		"theme": "Identity",
+		"scene": "spring",
+		"lines": "Self-discovery is not simply determining your personality type. It is understanding the motivations behind your decisions.",
+		"story": [
+			"Identity is influenced by society, family, experiences, relationships and personal decisions.",
+			"It is easy to inherit an identity without examining whether it accurately represents you.",
+			"Understanding yourself involves identifying what you genuinely value, what you fear, what gives you satisfaction, and what you are unwilling to sacrifice.",
+			"Self-discovery is not simply determining your personality type. It is understanding the motivations behind your decisions.",
+			"The better you understand yourself, the less likely you are to construct a life that looks successful externally but feels empty internally."
+		]
+	},
+	{
+		"id": "your-identity-changes-as-time-passes",
+		"kind": "teaching",
+		"title": "Your identity changes as time passes",
+		"theme": "Identity",
+		"scene": "spring",
+		"lines": "You do not owe your entire future to a decision made by a younger, less experienced version of yourself.",
+		"story": [
+			"The person you were five years ago may have different ambitions, preferences and beliefs from the person you are today.",
+			"This is a natural consequence of experience.",
+			"People sometimes remain committed to old goals because abandoning those goals feels like betraying their younger selves.",
+			"However, personal growth sometimes requires acknowledging that previous ambitions no longer reflect your current values.",
+			"You do not owe your entire future to a decision made by a younger, less experienced version of yourself.",
+			"Consistency is valuable, but adaptation is also necessary."
+		]
+	},
+	{
+		"id": "knowledge-intelligence-and-perspective",
+		"kind": "teaching",
+		"title": "Knowledge, intelligence and perspective",
+		"theme": "Wisdom",
+		"scene": "autumn",
+		"lines": "The first step toward expanding your understanding is recognizing how incomplete it currently is.",
+		"story": [
+			"Your perception of reality is influenced by the environments you have experienced.",
+			"Someone who has worked at only one company may assume all workplaces function similarly. Someone who has lived within one culture may believe its customs are universal.",
+			"Limited exposure can produce enormous confidence because you have not encountered enough evidence to challenge your assumptions.",
+			"Travel, reading, learning new skills and meeting people from different backgrounds can reveal possibilities that previously seemed unimaginable.",
+			"The first step toward expanding your understanding is recognizing how incomplete it currently is."
+		]
+	},
+	{
+		"id": "you-cannot-force-someone-to-understand-what-they-refuse-to-question",
+		"kind": "teaching",
+		"title": "You cannot force someone to understand what they refuse to question",
+		"theme": "Wisdom",
+		"scene": "autumn",
+		"lines": "You can offer someone a different perspective, but you cannot guarantee that they will accept it.",
+		"story": [
+			"People do not always adopt new beliefs simply because they encounter accurate information.",
+			"Beliefs are often connected to identity, community, security and emotional comfort.",
+			"Challenging someone's worldview can feel to them like challenging their entire existence.",
+			"Education requires more than delivering information. It requires curiosity, openness and a willingness to reconsider assumptions.",
+			"You can offer someone a different perspective, but you cannot guarantee that they will accept it.",
+			"Sometimes your energy is better spent developing your own understanding than endlessly arguing with someone unwilling to examine theirs."
+		]
+	},
+	{
+		"id": "information-is-not-the-same-as-knowledge-and-knowledge-is-not-wisdom",
+		"kind": "teaching",
+		"title": "Information is not the same as knowledge, and knowledge is not wisdom",
+		"theme": "Wisdom",
+		"scene": "autumn",
+		"lines": "Knowledge requires understanding, organizing and retaining information.",
+		"story": [
+			"Modern society provides access to an enormous quantity of information. But consuming information does not automatically make someone knowledgeable.",
+			"Knowledge requires understanding, organizing and retaining information.",
+			"Wisdom goes further by requiring sound judgment about when and how to apply that knowledge.",
+			"For example, reading twenty books about leadership does not guarantee that you can manage a team effectively.",
+			"Experience, reflection, practice and feedback are what transform theoretical knowledge into usable judgment."
+		]
+	},
+	{
+		"id": "pride-occupies-the-space-that-knowledge-could-have-filled",
+		"kind": "teaching",
+		"title": "Pride occupies the space that knowledge could have filled",
+		"theme": "Humility",
+		"scene": "autumn",
+		"lines": "One of the greatest obstacles to learning is the belief that you already know enough.",
+		"story": [
+			"One of the greatest obstacles to learning is the belief that you already know enough.",
+			"Beginners are often receptive because they recognize their ignorance. Experienced individuals can become resistant when new information challenges their expertise.",
+			"This is particularly dangerous in rapidly changing fields, where previously successful methods may become obsolete.",
+			"Intellectual humility means acknowledging the possibility that you are mistaken, even in areas where you have substantial experience.",
+			"Expertise and humility are not contradictory. The most capable people can understand a subject deeply while recognizing how much remains unknown."
+		]
+	},
+	{
+		"id": "even-knowledge-requires-moderation",
+		"kind": "teaching",
+		"title": "Even knowledge requires moderation",
+		"theme": "Moderation",
+		"scene": "winter",
+		"lines": "Do not become so occupied with preparing to live that you forget to live.",
+		"story": [
+			"The pursuit of improvement can itself become excessive.",
+			"Constantly consuming educational content may create the sensation of productivity without producing meaningful action.",
+			"There is always another book to read, another course to complete, another skill to learn and another subject to investigate.",
+			"Eventually, you must apply what you know.",
+			"Learning should increase your ability to engage with life, not become a method of avoiding it.",
+			"<em>Do not become so occupied with preparing to live that you forget to live.</em>"
+		]
+	},
+	{
+		"id": "wealth-is-a-tool-not-the-ultimate-purpose-of-existence",
+		"kind": "teaching",
+		"title": "Wealth is a tool, not the ultimate purpose of existence",
+		"theme": "Wealth",
+		"scene": "autumn",
+		"lines": "The important distinction is whether you possess wealth or whether the pursuit of wealth possesses you.",
+		"story": [
+			"Wealth provides security, comfort, access to resources and greater freedom of choice.",
+			"However, wealth derives much of its value from what it allows you to accomplish.",
+			"Accumulating money without considering what you want it to provide can turn a useful instrument into an endless pursuit.",
+			"Someone may sacrifice health, relationships and decades of time to accumulate wealth, only to discover that wealth cannot fully restore what was lost.",
+			"Financial ambition is not inherently wrong. The important distinction is whether you possess wealth or whether the pursuit of wealth possesses you."
+		]
+	},
+	{
+		"id": "reputation-is-a-form-of-social-capital",
+		"kind": "teaching",
+		"title": "Reputation is a form of social capital",
+		"theme": "Integrity",
+		"scene": "autumn",
+		"lines": "A strong reputation should ideally result from genuine value rather than becoming a substitute for it.",
+		"story": [
+			"Your reputation influences the opportunities other people are willing to offer you.",
+			"A person known for reliability may receive greater responsibilities. Someone known for integrity may attract stronger relationships. Someone known for expertise may gain access to professional opportunities.",
+			"Reputation can take you into environments that individual ability alone cannot immediately reach.",
+			"However, reputation is not necessarily an accurate measurement of character or competence.",
+			"A strong reputation should ideally result from genuine value rather than becoming a substitute for it."
+		]
+	},
+	{
+		"id": "vanity-causes-people-to-sacrifice-substance-for-appearance",
+		"kind": "teaching",
+		"title": "Vanity causes people to sacrifice substance for appearance",
+		"theme": "Integrity",
+		"scene": "autumn",
+		"lines": "Build a life that is valuable to you, rather than merely one that appears valuable to others.",
+		"story": [
+			"Vanity is the desire to appear valuable rather than necessarily becoming valuable.",
+			"It encourages people to purchase things they cannot afford, pursue prestigious titles they dislike or pretend to possess capabilities they have not developed.",
+			"Social media intensifies this tendency by rewarding visible achievements while concealing the struggles and circumstances behind them.",
+			"The problem is not enjoying beautiful things or receiving recognition.",
+			"The problem arises when maintaining appearances becomes more important than your actual well-being and objectives.",
+			"<em>Build a life that is valuable to you, rather than merely one that appears valuable to others.</em>"
+		]
+	},
+	{
+		"id": "understand-the-relationship-between-power-and-vulnerability",
+		"kind": "teaching",
+		"title": "Understand the relationship between power and vulnerability",
+		"theme": "Power",
+		"scene": "summer",
+		"lines": "Understanding that the world contains cruelty does not require becoming cruel yourself.",
+		"story": [
+			"The world is not always fair. Power, resources, influence and capability affect the outcomes available to individuals.",
+			"Being morally correct does not automatically guarantee protection from exploitation.",
+			"Recognizing this reality encourages you to develop competence, independence and the ability to protect your interests.",
+			"Understanding that the world contains cruelty does not require becoming cruel yourself.",
+			"Power can be used to exploit vulnerable individuals, but it can also be used to protect them."
+		]
+	},
+	{
+		"id": "hatred-is-powerful-but-difficult-to-control",
+		"kind": "teaching",
+		"title": "Hatred is powerful but difficult to control",
+		"theme": "Power",
+		"scene": "summer",
+		"lines": "Anger can be useful when it identifies injustice or motivates necessary change.",
+		"story": [
+			"Anger and hatred can provide enormous motivation.",
+			"Someone who experiences humiliation or injustice may become intensely committed to proving others wrong.",
+			"But hatred can also distort priorities and cause disproportionate reactions.",
+			"When revenge becomes your life's primary objective, the people you resent continue to influence your decisions even when they are no longer present.",
+			"Anger can be useful when it identifies injustice or motivates necessary change. It becomes destructive when it determines the entire direction of your existence."
+		]
+	},
+	{
+		"id": "compassion-emerges-from-recognizing-yourself-in-others",
+		"kind": "teaching",
+		"title": "Compassion emerges from recognizing yourself in others",
+		"theme": "Compassion",
+		"scene": "spring",
+		"lines": "Empathy requires recognizing that other people possess internal experiences as meaningful as your own.",
+		"story": [
+			"Suffering can produce two different responses.",
+			"Some people become indifferent because they believe everyone else should endure what they endured. Others become compassionate because they understand how painful those experiences can be.",
+			"Empathy requires recognizing that other people possess internal experiences as meaningful as your own.",
+			"Personal hardship can deepen your understanding of humanity when you refuse to allow it to turn entirely into bitterness.",
+			"The strongest person is not necessarily the one who dominates everyone else. Strength can also be expressed through protecting someone who cannot protect themselves."
+		]
+	},
+	{
+		"id": "time-is-your-most-irreplaceable-resource",
+		"kind": "teaching",
+		"title": "Time is your most irreplaceable resource",
+		"theme": "Time",
+		"scene": "autumn",
+		"lines": "But elapsed time cannot be recovered.",
+		"story": [
+			"Almost everything in life can be recovered or replaced to some degree.",
+			"Money can be earned again. New friendships can form. Skills can be relearned. Careers can be rebuilt.",
+			"But elapsed time cannot be recovered.",
+			"This gives every decision an additional cost beyond its immediate consequences: the portion of your life spent making and maintaining that decision.",
+			"Spending ten years pursuing a goal you do not genuinely care about is substantially different from losing money pursuing it.",
+			"This does not mean every moment must be productive. Rest, entertainment, friendship and enjoyment are legitimate uses of time.",
+			"It means that your time should reflect what you actually consider important."
+		]
+	},
+	{
+		"id": "both-happiness-and-suffering-are-temporary",
+		"kind": "teaching",
+		"title": "Both happiness and suffering are temporary",
+		"theme": "Acceptance",
+		"scene": "winter",
+		"lines": "During periods of suffering, the present can feel permanent.",
+		"story": [
+			"During periods of suffering, the present can feel permanent.",
+			"During periods of happiness, people may believe their circumstances will never change.",
+			"Neither assumption accurately reflects life.",
+			"Accepting impermanence can reduce despair during difficult periods and increase appreciation during enjoyable ones.",
+			"It also encourages you not to make irreversible decisions based solely on temporary emotional states."
+		]
+	},
+	{
+		"id": "dreams-can-inspire-you-or-imprison-you",
+		"kind": "teaching",
+		"title": "Dreams can inspire you or imprison you",
+		"theme": "Dreams",
+		"scene": "spring",
+		"lines": "Dreams become valuable when they influence your behavior in reality.",
+		"story": [
+			"Imagination allows humans to envision possibilities that do not yet exist.",
+			"Every ambitious project begins with some conception of a different future.",
+			"However, imagining success can become psychologically rewarding even when you take no steps toward achieving it.",
+			"There is a difference between visualizing a goal and substituting visualization for action.",
+			"Dreams become valuable when they influence your behavior in reality.",
+			"Otherwise, they may simply provide temporary escape from circumstances you are unwilling to confront."
+		]
+	},
+	{
+		"id": "accept-reality-without-allowing-it-to-defeat-your-spirit",
+		"kind": "teaching",
+		"title": "Accept reality without allowing it to defeat your spirit",
+		"theme": "Acceptance",
+		"scene": "winter",
+		"lines": "Accepting reality does not mean approving of everything that happens.",
+		"story": [
+			"Accepting reality does not mean approving of everything that happens.",
+			"It means acknowledging circumstances accurately enough to respond effectively.",
+			"Denial wastes energy fighting the existence of a problem. Resignation abandons the possibility of improvement.",
+			"Acceptance provides a foundation between these extremes.",
+			"You acknowledge what happened, understand what remains within your control, and decide what to do next.",
+			"This is where hope, wisdom, courage and perseverance intersect."
+		]
+	},
+	{
+		"id": "life-is-a-continuous-process-of-becoming",
+		"kind": "teaching",
+		"title": "Life is a continuous process of becoming",
+		"theme": "Growth",
+		"scene": "spring",
+		"lines": "There is no final point at which a human being has solved every problem.",
+		"story": [
+			"Life is not a process of acquiring a permanent collection of achievements and then remaining unchanged forever.",
+			"Success introduces new challenges. Knowledge reveals additional ignorance. Relationships change. Priorities evolve. Circumstances become unfamiliar.",
+			"There is no final point at which a human being has solved every problem.",
+			"Personal development therefore requires continual adaptation.",
+			"Instead of expecting to arrive at a state where nothing difficult happens again, you can develop the capabilities necessary to navigate an uncertain and changing existence.",
+			"Life is filled with predicaments.\nHope gives you a reason to continue.\nCourage allows you to take the first step.\nWisdom determines which direction to take.\nStrength allows you to overcome obstacles.\nPerseverance carries you through suffering.\nHumility allows you to continue learning.\nResponsibility allows you to bear freedom.\nLove reminds you that you are human.\nAnd understanding yourself allows you to decide what all of it is ultimately for."
+		]
+	}
+]
