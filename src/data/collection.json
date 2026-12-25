@@ -887,5 +887,158 @@
 			"Instead of expecting to arrive at a state where nothing difficult happens again, you can develop the capabilities necessary to navigate an uncertain and changing existence.",
 			"Life is filled with predicaments.\nHope gives you a reason to continue.\nCourage allows you to take the first step.\nWisdom determines which direction to take.\nStrength allows you to overcome obstacles.\nPerseverance carries you through suffering.\nHumility allows you to continue learning.\nResponsibility allows you to bear freedom.\nLove reminds you that you are human.\nAnd understanding yourself allows you to decide what all of it is ultimately for."
 		]
+	},
+	{
+		"id": "your-only-competition-is-who-you-were-yesterday",
+		"kind": "teaching",
+		"title": "Your only competition is who you were yesterday",
+		"theme": "Growth",
+		"scene": "spring",
+		"lines": "Your only competition is who you were yesterday.",
+		"story": ["Your only competition is who you were yesterday."]
+	},
+	{
+		"id": "wrong-choices-teach-us-what-is-right",
+		"kind": "teaching",
+		"title": "Wrong choices teach us what is right",
+		"theme": "Growth",
+		"scene": "spring",
+		"lines": "It is only because of the wrong choices that we get to know what's right.",
+		"story": [
+			"It is only because of the wrong choices that we get to know what's right."
+		]
+	},
+	{
+		"id": "pressure-turns-sand-into-glass",
+		"kind": "teaching",
+		"title": "Pressure turns sand into glass",
+		"theme": "Growth",
+		"scene": "spring",
+		"lines": "Only through pressure does sand become glass.",
+		"story": [
+			"People are like sand. Only through pressure does sand become glass. Its value is only seen in the light, never in the dark."
+		]
+	},
+	{
+		"id": "regret-a-chapter-not-the-whole-story",
+		"kind": "teaching",
+		"title": "Regret a chapter, not the whole story",
+		"theme": "Courage",
+		"scene": "winter",
+		"lines": "You can regret a chapter without wishing away your whole story.",
+		"story": ["You can regret a chapter without wishing away your whole story."]
+	},
+	{
+		"id": "the-value-of-sharing-hearts",
+		"kind": "teaching",
+		"title": "The value of sharing hearts",
+		"theme": "Love",
+		"scene": "spring",
+		"lines": "My inability to forget her is not only because of the heart she gave me, but also because of the value of life I gained by sharing hearts with her.",
+		"story": [
+			"My inability to forget her is not only because of the heart she gave me, but also because of the value of life I gained by sharing hearts with her."
+		]
+	},
+	{
+		"id": "take-everything",
+		"kind": "teaching",
+		"title": "Take everything",
+		"theme": "Love",
+		"scene": "spring",
+		"lines": "If more of you means less of me, take everything.",
+		"story": ["If more of you means less of me, take everything."]
+	},
+	{
+		"id": "a-shared-heart-turns-hell-into-heaven",
+		"kind": "teaching",
+		"title": "A shared heart turns hell into heaven",
+		"theme": "Love",
+		"scene": "spring",
+		"lines": "Life may be hell, but if you share your heart, it can be heaven.",
+		"story": [
+			"Life may be hell, but if you share your heart, it can be heaven."
+		]
+	},
+	{
+		"id": "moving-forward-can-mean-rest",
+		"kind": "teaching",
+		"title": "Moving forward can mean rest",
+		"theme": "Peace",
+		"scene": "winter",
+		"lines": "Some days, moving forward means allowing yourself to rest.",
+		"story": ["Some days, moving forward means allowing yourself to rest."]
+	},
+	{
+		"id": "just-give-it-your-all",
+		"kind": "teaching",
+		"title": "Just give it your all",
+		"theme": "Purpose",
+		"scene": "autumn",
+		"lines": "For things you can't control, just let it go, and for things you can... <em>just give it your all</em>.",
+		"story": [
+			"In the end, nothing in this world goes exactly as we want it to. So just do what you can. How others think isn't something you can control. For things you can't control, just let it go, and for things you can... <em>just give it your all</em>."
+		]
+	},
+	{
+		"id": "start-simple-measure-everything",
+		"kind": "teaching",
+		"title": "Start simple, measure everything",
+		"theme": "Work",
+		"scene": "summer",
+		"lines": "Start simple, measure everything, and add complexity only when you have clear evidence of needing it.",
+		"story": [
+			"Start simple, measure everything, and add complexity only when you have clear evidence of needing it."
+		]
+	},
+	{
+		"id": "balance-compassion-with-preparation",
+		"kind": "teaching",
+		"title": "Balance compassion with preparation",
+		"theme": "Compassion",
+		"scene": "spring",
+		"lines": "Until governments balance compassion with preparation, frustration will keep rising while rule followers get unfairly blamed.",
+		"story": [
+			"Until governments balance compassion with preparation, frustration will keep rising while rule followers get unfairly blamed."
+		]
+	},
+	{
+		"id": "glass-in-the-dark",
+		"kind": "teaching",
+		"title": "Glass in the dark",
+		"theme": "Warning",
+		"scene": "winter",
+		"lines": "Glass shines like a beautiful gem when illuminated by light, but becomes a sharp and dangerous monstrosity in the absence of light.",
+		"story": [
+			"Glass shines like a beautiful gem when illuminated by light, but becomes a sharp and dangerous monstrosity in the absence of light."
+		]
+	},
+	{
+		"id": "the-deceived-do-not-know",
+		"kind": "teaching",
+		"title": "The deceived do not know",
+		"theme": "Warning",
+		"scene": "winter",
+		"lines": "A deceived person does not know that he is deceived.",
+		"story": ["A deceived person does not know that he is deceived."]
+	},
+	{
+		"id": "believe-to-doubt-doubt-to-believe",
+		"kind": "teaching",
+		"title": "Believe to doubt, doubt to believe",
+		"theme": "Warning",
+		"scene": "winter",
+		"lines": "Believe to doubt, doubt to believe.",
+		"story": ["Believe to doubt, doubt to believe."]
+	},
+	{
+		"id": "stay-out-of-stagnant-water",
+		"kind": "teaching",
+		"title": "Stay out of stagnant water",
+		"theme": "Warning",
+		"scene": "winter",
+		"lines": "That's why we shouldn't put ourselves in rotten water.",
+		"story": [
+			"No one stays stagnant because they want to. After staying in the water for a while, they start to like it and lose their opportunities to get out of the stagnant water. That's why we shouldn't put ourselves in rotten water."
+		]
 	}
 ]
